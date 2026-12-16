@@ -1,0 +1,13 @@
+os: dahua-ptz
+text: 'Dahua PTZ Camera'
+type: surveillance
+icon: dahua
+group: dahua
+snmp_max_oid: 1
+over:
+    - { graph: device_bits, text: 'Device Traffic' }
+discovery:
+    -
+        sysDescr:
+            - DH-SD
+            - DHI-SD
