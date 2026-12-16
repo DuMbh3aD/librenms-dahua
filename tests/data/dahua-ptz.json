@@ -3,7 +3,7 @@
         "discovery": {
             "devices": [
                 {
-                    "sysName": "(none)",
+                    "sysName": "test-ptz",
                     "sysObjectID": ".1.3.6.1.4.1.8072.3.2.10",
                     "sysDescr": "DH-SD5A432GB-HNR",
                     "sysContact": "market@dahuatech.com",

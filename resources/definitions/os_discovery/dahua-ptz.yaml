@@ -1,5 +1,8 @@
 modules:
     os:
+        sysName:
+            - DAHUA-SNMP-MIB::machineName.0
+            - SNMPv2-MIB::sysName.0
         hardware: DAHUA-SNMP-MIB::deviceType.0
         version: DAHUA-SNMP-MIB::softwareRevision.0
         serial: DAHUA-SNMP-MIB::serialNumber.0
