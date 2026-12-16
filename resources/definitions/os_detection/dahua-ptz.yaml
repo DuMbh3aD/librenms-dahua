@@ -4,6 +4,20 @@ type: surveillance
 icon: dahua
 group: dahua
 snmp_max_oid: 1
+snmp_bulk: false
+discovery_modules:
+    printer-supplies: false
+    vrf: false
+    ospfv3: false
+    bgp-peers: false
+    stp: false
+    ucd-diskio: false
+poller_modules:
+    printer-supplies: false
+    bgp-peers: false
+    ospf: false
+    stp: false
+    ucd-diskio: false
 over:
     - { graph: device_bits, text: 'Device Traffic' }
 discovery:
