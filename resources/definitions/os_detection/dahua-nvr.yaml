@@ -3,6 +3,7 @@ text: 'Dahua NVR'
 type: surveillance
 icon: dahua
 group: dahua
+snmp_bulk: false
 over:
     - { graph: device_bits, text: 'Device Traffic' }
 discovery:
